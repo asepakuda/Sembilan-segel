@@ -4,27 +4,46 @@ RPG aksi 3D untuk HP. Agares memulai petualangan dari level 1. Dia lemah, sendir
 
 Seluruh game ada di `index.html`. File lainnya dipakai supaya game bisa dipasang sebagai aplikasi.
 
+Alamat game: `https://asepakuda.github.io/sembilan-segel/`
+
 ## Memasang di GitHub lewat HP
 
-1. Buka repository `Legenda-arunika` di Chrome, lalu tekan **Add file > Upload files**.
-2. Pilih semua file ini sekaligus, lalu tekan **Commit changes**:
-   `index.html`, `manifest.json`, `sw.js`, `ikon-192.png`, `ikon-512.png`, `ikon-maskable-192.png`, `ikon-maskable-512.png`, `layar-1.jpg`, `layar-2.jpg`, `layar-3.jpg`, `README.md`
-3. Tunggu 2 sampai 5 menit, lalu buka alamat gamenya: `https://asepakuda.github.io/Legenda-arunika/`
+Nama repository tidak boleh memakai spasi, jadi tulisannya `sembilan-segel`.
+
+### Cara cepat: mengganti nama repository yang sudah ada
+
+1. Buka repository `Legenda-arunika` di Chrome, lalu tekan **Settings**.
+2. Di kolom **Repository name**, ganti namanya menjadi `sembilan-segel`, lalu tekan **Rename**.
+3. Kembali ke halaman repository, tekan **Add file > Upload files**, pilih semua file di bawah ini sekaligus, lalu tekan **Commit changes**.
+4. Tunggu 2 sampai 5 menit, lalu buka alamat game di atas.
+
+Setelah namanya diganti, alamat lama tidak bisa dibuka lagi. APK lama yang memakai alamat itu ikut berhenti, jadi buat APK baru.
+
+### Cara lain: membuat repository baru
+
+1. Di github.com tekan **+ > New repository**, isi namanya `sembilan-segel`, pilih **Public**, lalu tekan **Create repository**.
+2. Tekan **uploading an existing file**, pilih semua file di bawah ini sekaligus, lalu tekan **Commit changes**.
+3. Buka **Settings > Pages**, pilih **Deploy from a branch**, branch **main**, folder **/ (root)**, lalu tekan **Save**.
+4. Tunggu 2 sampai 5 menit, lalu buka alamat game di atas.
+
+### File yang diunggah
+
+`index.html`, `manifest.json`, `sw.js`, `ikon-192.png`, `ikon-512.png`, `ikon-maskable-192.png`, `ikon-maskable-512.png`, `layar-1.jpg`, `layar-2.jpg`, `layar-3.jpg`, `README.md`
 
 Nama file jangan diubah, dan semuanya harus sejajar, tidak di dalam folder. File lama dengan nama yang sama akan tertimpa sendiri. Kalau HP menambahkan angka pada nama file, misalnya `index (1).html`, hapus dulu angkanya.
 
-Untuk repository baru: buat repository **Public**, unggah file yang sama, lalu buka **Settings > Pages**, pilih **Deploy from a branch**, branch **main**, folder **/ (root)**, dan **Save**.
-
 ## Membuat APK di pwabuilder.com
 
-APK yang sudah terpasang tidak perlu dibuat ulang. APK itu membuka alamat game di atas, jadi isinya ikut berubah setelah file baru diunggah. Buat APK baru hanya kalau ingin ikon yang baru.
-
-1. Buka [pwabuilder.com](https://www.pwabuilder.com), tempel alamat game, lalu tekan **Start**.
-2. Tekan **Package For Stores**, lalu pilih **Android**.
-3. Pilih paket Android yang menghasilkan APK bertanda tangan (**Signing key: Create new**), lalu unduh filenya.
-4. Buka file zip hasil unduhan, lalu pasang file `.apk` di dalamnya.
+1. Buka alamat game di Chrome dulu. Kalau logo Sembilan Segel muncul, lanjutkan.
+2. Buka [pwabuilder.com](https://www.pwabuilder.com), tempel `https://asepakuda.github.io/sembilan-segel/`, lalu tekan **Start**.
+3. Pastikan yang muncul nama Sembilan Segel dengan ikon pedang menyala. Kalau yang muncul logo kucing, alamat yang ditempel salah: alamat berawalan `github.com` adalah tempat menyimpan file, bukan gamenya.
+4. Tekan **Package For Stores**, lalu pilih **Android**.
+5. Pilih paket Android yang menghasilkan APK bertanda tangan (**Signing key: Create new**), lalu unduh filenya.
+6. Hapus dulu aplikasi Langkah Senja yang lama dari HP. Setelah itu buka file zip hasil unduhan dan pasang file `.apk` di dalamnya.
 
 Simpan file kunci (`signing.keystore`) dan kata sandinya dari zip itu di tempat pribadi. Jangan diunggah ke GitHub. Kunci itu dibutuhkan kalau suatu saat APK yang sama ingin diperbarui.
+
+Setelah APK terpasang, perubahan game cukup diunggah ke GitHub. APK tidak perlu dibuat ulang selama alamat gamenya tetap sama.
 
 ### Menghilangkan bar alamat di atas APK
 
